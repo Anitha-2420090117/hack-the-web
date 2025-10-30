@@ -1,0 +1,52 @@
+/* very simple styling — keep it readable for beginners */
+:root {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  padding: 24px;
+  background: #f7f9fc;
+  color: #0b1321;
+}
+
+main {
+  max-width: 720px;
+  margin: 24px auto;
+}
+
+h1 {
+  margin: 0 0 12px 0;
+  font-size: 1.6rem;
+}
+
+.card {
+  background: white;
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(9,30,66,0.06);
+  margin-top: 12px;
+}
+
+.card.small { max-width: 360px; }
+
+button {
+  padding: 10px 14px;
+  border-radius: 6px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:active { transform: translateY(1px); }
+
+.hint {
+  margin-top: 8px;
+  color: #6b7280;
+  font-size: 0.95rem;
+}
+
+footer { margin-top: 18px; color: #9aa4b2; font-size: 0.9rem; }

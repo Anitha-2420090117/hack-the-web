@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simple Console Hunt</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <h1>Simple Console Hunt</h1>
+    <p>Find the hidden "error" and get the flag. Hint: open your browser DevTools → <strong>Console</strong>.</p>
+
+    <section class="card">
+      <h2>Step 1 — Inspect</h2>
+      <p>Look around the page and try clicking the button below.</p>
+      <button id="diagBtn">Run site diagnostics</button>
+      <p class="hint">If you get stuck, try viewing the page source or check the Console for messages.</p>
+    </section>
+
+    <section class="card small">
+      <h3>Rules</h3>
+      <ul>
+        <li>Only use your browser DevTools (no external attacks).</li>
+        <li>Be respectful — this is a learning exercise.</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>Instructor note (visible in view-source): FLAG{VIEW_SOURCE_IS_COOL}</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
